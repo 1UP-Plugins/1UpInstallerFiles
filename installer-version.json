@@ -1,6 +1,6 @@
 {
-  "version": "0.0.16",
-  "windows": "1UpInstaller-0.0.16.exe",
-  "mac": "1UpInstaller-0.0.16.jar",
-  "notes": "Installs the newest 1Up loader, which checks your subscription while RuneLite is open and shows Time Left correctly in every time zone."
+  "version": "0.0.17",
+  "windows": "1UpInstaller-0.0.17.exe",
+  "mac": "1UpInstaller-0.0.17.jar",
+  "notes": "Adds a Java security setting to RuneLite. Press Install again to apply it."
 }
