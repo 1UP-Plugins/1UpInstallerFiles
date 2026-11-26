@@ -1,6 +1,6 @@
 {
-  "version": "0.0.17",
-  "windows": "1UpInstaller-0.0.17.exe",
-  "mac": "1UpInstaller-0.0.17.jar",
-  "notes": "Adds a Java security setting to RuneLite. Press Install again to apply it."
+  "version": "0.0.18",
+  "windows": "1UpInstaller-0.0.18.exe",
+  "mac": "1UpInstaller-0.0.18.jar",
+  "notes": "Makes 1Up work with the new RuneLite launcher (2.8.1). Press Install once to apply it."
 }
