@@ -1,6 +1,6 @@
 {
-  "version": "0.0.18",
-  "windows": "1UpInstaller-0.0.18.exe",
-  "mac": "1UpInstaller-0.0.18.jar",
-  "notes": "Makes 1Up work with the new RuneLite launcher (2.8.1). Press Install once to apply it."
+  "version": "0.0.20",
+  "windows": "1UpInstaller-0.0.20.exe",
+  "mac": "1UpInstaller-0.0.20.jar",
+  "notes": "Improves how 1Up starts with RuneLite. Close RuneLite, then press Install once to apply it."
 }
